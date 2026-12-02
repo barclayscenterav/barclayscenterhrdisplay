@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:50:04.991Z",
+  "updated_at": "2026-12-02T19:50:08.316Z",
   "items": [
-    {
-      "id": "732079348",
-      "title": "Training Announcement",
-      "asset_id": 732079348,
-      "asset_name": "0f0e2fec-8ffc-4524-bfe3-d8a4996dddc6.jpg",
-      "file_type": "image/jpeg",
-      "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/0f0e2fec-8ffc-4524-bfe3-d8a4996dddc6.jpg",
-      "duration_seconds": 7,
-      "is_active": true,
-      "created_at": "2026-11-10T16:15:40.166Z",
-      "updated_at": "2026-11-10T16:18:03.839Z"
-    },
     {
       "id": "732079539",
       "title": "What’s Happening",
