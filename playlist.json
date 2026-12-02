@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:53:49.420Z",
+  "updated_at": "2026-12-02T19:53:51.986Z",
   "items": [
     {
       "id": "823826332",
@@ -85,6 +85,18 @@
       "is_active": true,
       "created_at": "2026-12-02T19:53:49.420Z",
       "updated_at": "2026-12-02T19:53:49.420Z"
+    },
+    {
+      "id": "823827558",
+      "title": "Seasonal and Community Highlights",
+      "asset_id": 823827558,
+      "asset_name": "8b1e6020-4aa9-4eef-a460-23d589c6c65a.jpg",
+      "file_type": "image/jpeg",
+      "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/8b1e6020-4aa9-4eef-a460-23d589c6c65a.jpg",
+      "duration_seconds": 10,
+      "is_active": true,
+      "created_at": "2026-12-02T19:53:51.986Z",
+      "updated_at": "2026-12-02T19:53:51.986Z"
     }
   ]
 }
