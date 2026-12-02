@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:56:18.187Z",
+  "updated_at": "2026-12-02T19:56:21.609Z",
   "items": [
     {
       "id": "823826332",
@@ -229,6 +229,18 @@
       "is_active": true,
       "created_at": "2026-12-02T19:56:18.187Z",
       "updated_at": "2026-12-02T19:56:18.187Z"
+    },
+    {
+      "id": "823835649",
+      "title": "What’s Happening",
+      "asset_id": 823835649,
+      "asset_name": "b04c4bb6-411d-4fe0-ad02-70388b1db85c.jpg",
+      "file_type": "image/jpeg",
+      "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/b04c4bb6-411d-4fe0-ad02-70388b1db85c.jpg",
+      "duration_seconds": 10,
+      "is_active": true,
+      "created_at": "2026-12-02T19:56:21.609Z",
+      "updated_at": "2026-12-02T19:56:21.609Z"
     }
   ]
 }
