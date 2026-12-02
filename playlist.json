@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:53:51.986Z",
+  "updated_at": "2026-12-02T19:54:15.053Z",
   "items": [
     {
       "id": "823826332",
@@ -9,10 +9,10 @@
       "asset_name": "20e3a30c-f955-4480-9bdc-c72e9839a677.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/20e3a30c-f955-4480-9bdc-c72e9839a677.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:33.817Z",
-      "updated_at": "2026-12-02T19:53:33.817Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823826493",
@@ -21,10 +21,10 @@
       "asset_name": "60ee8a97-9aa7-4151-8e13-295bff9e035c.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/60ee8a97-9aa7-4151-8e13-295bff9e035c.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:36.355Z",
-      "updated_at": "2026-12-02T19:53:36.355Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823826656",
@@ -33,10 +33,10 @@
       "asset_name": "7e247d9f-a891-4013-98d4-c3562dedae47.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/7e247d9f-a891-4013-98d4-c3562dedae47.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:38.990Z",
-      "updated_at": "2026-12-02T19:53:38.990Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823826827",
@@ -45,10 +45,10 @@
       "asset_name": "c43ee9b4-ca30-4b07-a1b2-cd395de4033a.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/c43ee9b4-ca30-4b07-a1b2-cd395de4033a.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:41.504Z",
-      "updated_at": "2026-12-02T19:53:41.504Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823827011",
@@ -57,10 +57,10 @@
       "asset_name": "cd7f6d26-ffcd-4fc1-a66a-5d61cd874c58.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/cd7f6d26-ffcd-4fc1-a66a-5d61cd874c58.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:53:44.143Z",
-      "updated_at": "2026-12-02T19:53:44.143Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823827226",
@@ -69,10 +69,10 @@
       "asset_name": "ea490f9c-335b-4ca9-8405-e503f9455bcb.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/ea490f9c-335b-4ca9-8405-e503f9455bcb.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:46.831Z",
-      "updated_at": "2026-12-02T19:53:46.831Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823827357",
@@ -84,7 +84,7 @@
       "duration_seconds": 10,
       "is_active": true,
       "created_at": "2026-12-02T19:53:49.420Z",
-      "updated_at": "2026-12-02T19:53:49.420Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     },
     {
       "id": "823827558",
@@ -93,10 +93,10 @@
       "asset_name": "8b1e6020-4aa9-4eef-a460-23d589c6c65a.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/8b1e6020-4aa9-4eef-a460-23d589c6c65a.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:53:51.986Z",
-      "updated_at": "2026-12-02T19:53:51.986Z"
+      "updated_at": "2026-12-02T19:54:15.053Z"
     }
   ]
 }
