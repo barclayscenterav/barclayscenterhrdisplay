@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:57:51.341Z",
+  "updated_at": "2026-12-04T13:54:12.673Z",
   "items": [
     {
       "id": "823826332",
@@ -241,6 +241,18 @@
       "is_active": true,
       "created_at": "2026-12-02T19:56:21.609Z",
       "updated_at": "2026-12-02T19:57:51.341Z"
+    },
+    {
+      "id": "832387761",
+      "title": "3",
+      "asset_id": 832387761,
+      "asset_name": "2b2a058d-a301-4db1-8294-cb8f0cbb2e7b.jpg",
+      "file_type": "image/jpeg",
+      "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/2b2a058d-a301-4db1-8294-cb8f0cbb2e7b.jpg",
+      "duration_seconds": 10,
+      "is_active": true,
+      "created_at": "2026-12-04T13:54:12.673Z",
+      "updated_at": "2026-12-04T13:54:12.673Z"
     }
   ]
 }
