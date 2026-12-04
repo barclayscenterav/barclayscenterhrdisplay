@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T13:54:16.395Z",
+  "updated_at": "2026-12-04T13:54:38.959Z",
   "items": [
     {
       "id": "823826332",
@@ -12,7 +12,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:33.817Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823826493",
@@ -24,7 +24,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:36.355Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823826656",
@@ -36,7 +36,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:38.990Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823826827",
@@ -48,7 +48,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:41.504Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823827011",
@@ -60,7 +60,7 @@
       "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:53:44.143Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823827226",
@@ -72,7 +72,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:53:46.831Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823827357",
@@ -84,7 +84,7 @@
       "duration_seconds": 10,
       "is_active": true,
       "created_at": "2026-12-02T19:53:49.420Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823833871",
@@ -96,7 +96,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:55:47.338Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823834053",
@@ -108,7 +108,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:55:51.055Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823834231",
@@ -120,7 +120,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:55:54.536Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823835094",
@@ -132,7 +132,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:56:11.996Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823834386",
@@ -144,7 +144,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:55:57.745Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823833697",
@@ -156,7 +156,7 @@
       "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:55:43.391Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823834535",
@@ -168,7 +168,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:56:01.027Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823834697",
@@ -180,7 +180,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:56:05.063Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823834893",
@@ -192,7 +192,7 @@
       "duration_seconds": 5,
       "is_active": true,
       "created_at": "2026-12-02T19:56:08.574Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823827558",
@@ -204,7 +204,7 @@
       "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:53:51.986Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823835287",
@@ -216,7 +216,7 @@
       "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:56:15.093Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823835470",
@@ -228,7 +228,7 @@
       "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:56:18.187Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "823835649",
@@ -240,7 +240,7 @@
       "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-02T19:56:21.609Z",
-      "updated_at": "2026-12-02T19:57:51.341Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "832387761",
@@ -249,10 +249,10 @@
       "asset_name": "2b2a058d-a301-4db1-8294-cb8f0cbb2e7b.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/2b2a058d-a301-4db1-8294-cb8f0cbb2e7b.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 7,
       "is_active": true,
       "created_at": "2026-12-04T13:54:12.673Z",
-      "updated_at": "2026-12-04T13:54:12.673Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     },
     {
       "id": "832387984",
@@ -261,10 +261,10 @@
       "asset_name": "748282ec-b128-4b28-94ae-c7dedf5138a1.jpg",
       "file_type": "image/jpeg",
       "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/748282ec-b128-4b28-94ae-c7dedf5138a1.jpg",
-      "duration_seconds": 10,
+      "duration_seconds": 15,
       "is_active": true,
       "created_at": "2026-12-04T13:54:16.395Z",
-      "updated_at": "2026-12-04T13:54:16.395Z"
+      "updated_at": "2026-12-04T13:54:38.959Z"
     }
   ]
 }
