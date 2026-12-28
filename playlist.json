@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:20:39.673Z",
+  "updated_at": "2026-12-28T20:20:43.339Z",
   "items": [
     {
       "id": "960683255",
@@ -49,6 +49,18 @@
       "is_active": true,
       "created_at": "2026-12-28T20:20:39.673Z",
       "updated_at": "2026-12-28T20:20:39.673Z"
+    },
+    {
+      "id": "960684148",
+      "title": "5",
+      "asset_id": 960684148,
+      "asset_name": "bed98e15-737b-4731-ad93-feb5f182ca01.jpg",
+      "file_type": "image/jpeg",
+      "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/bed98e15-737b-4731-ad93-feb5f182ca01.jpg",
+      "duration_seconds": 5,
+      "is_active": true,
+      "created_at": "2026-12-28T20:20:43.339Z",
+      "updated_at": "2026-12-28T20:20:43.339Z"
     }
   ]
 }
