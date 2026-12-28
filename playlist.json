@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:16:59.824Z",
+  "updated_at": "2026-12-28T20:17:03.957Z",
   "items": [
-    {
-      "id": "823835094",
-      "title": "Photo Announcement – Variation 3",
-      "asset_id": 823835094,
-      "asset_name": "d0c620fb-a8ee-4268-b81c-7617daa33957.jpg",
-      "file_type": "image/jpeg",
-      "media_url": "https://github.com/barclayscenterav/barclayscenterhrdisplay/releases/download/employee-lounge-media/d0c620fb-a8ee-4268-b81c-7617daa33957.jpg",
-      "duration_seconds": 5,
-      "is_active": true,
-      "created_at": "2026-12-02T19:56:11.996Z",
-      "updated_at": "2026-12-14T15:47:20.688Z"
-    },
     {
       "id": "823834386",
       "title": "Photo Announcement – Variation 3 (5)",
